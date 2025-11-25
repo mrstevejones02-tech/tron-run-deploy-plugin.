@@ -1,0 +1,9 @@
+{
+  "name": "Run & Deploy",
+  "version": "1.0.0",
+  "description": "Deploy and run Tron smart contracts directly from Tron IDE",
+  "author": "YourName",
+  "main": "plugin.js",
+  "tronscanCompatible": true,
+  "url": "https://cdn.jsdelivr.net/gh/<your-github-username>/tron-run-deploy-plugin@main/plugin.js"
+}
